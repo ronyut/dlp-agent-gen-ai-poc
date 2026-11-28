@@ -1,4 +1,4 @@
-# DLP Agent for GenAI Monitoring
+# DLP Agent for GenAI Monitoring - PoC
 
 Windows endpoint monitoring prototype that detects potential data leakage to GenAI workflows through:
 
